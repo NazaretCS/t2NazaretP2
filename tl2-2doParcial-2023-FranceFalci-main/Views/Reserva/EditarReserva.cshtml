@@ -1,0 +1,50 @@
+@using Reservas.Modelos;
+@model EditarReservaViewModel
+<form asp-controller="Reserva" asp-action="EditarReserva">
+  <input hidden asp-for="@Model.IdReserva">
+
+  <div class="form-group">
+    <label asp-for="@Model.Nombre"></label>
+    <input asp-for="@Model.Nombre" class="form-control" />
+    <span asp-validation-for="@Model.Nombre" class="text-danger"></span>
+
+  </div>
+
+  <div class="form-group">
+    <label asp-for="@Model.NumComensales"></label>
+    <input asp-for="@Model.NumComensales" class="form-control" />
+    <span asp-validation-for="@Model.NumComensales" class="text-danger"></span>
+
+  </div>
+  <div class="form-group">
+    <label asp-for="@Model.Codigo"></label>
+    <input asp-for="@Model.Codigo" class="form-control" disabled />
+    <span asp-validation-for="@Model.Codigo" class="text-danger"></span>
+
+  </div>
+  <div class="form-group">
+    <label asp-for="@Model.IdMesa"></label>
+    <select asp-for="@Model.IdMesa" class="form-control" disabled>
+      @foreach (var mesa in @Model.mesas)
+      {
+        <option value="@mesa.IdMesa">@mesa.Nombre</option>
+      }
+    </select>
+  </div>
+  <div class="form-group">
+    <label asp-for="@Model.evento"></label>
+    <select asp-for="@Model.evento" class="form-control" disabled>
+      @foreach (var evento in Enum.GetValues(typeof(Evento)))
+      {
+        <option value="@evento">@evento</option>
+      }
+    </select>
+  </div>
+
+
+
+  <button type="submit" class="btn btn-primary">Enviar</button>
+</form>
+@section Scripts {
+  <partial name="_ValidationScriptsPartial" />
+}

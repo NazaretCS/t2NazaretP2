@@ -1,0 +1,88 @@
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.AssemblyInfoInputs.cache
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.AssemblyInfo.cs
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.csproj.CoreCompileInputs.cache
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.MvcApplicationPartsAssemblyInfo.cache
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.RazorAssemblyInfo.cache
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.RazorAssemblyInfo.cs
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\appsettings.Development.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\appsettings.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\template.staticwebassets.runtime.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\template.exe
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\template.deps.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\template.runtimeconfig.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\template.dll
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\bin\Debug\net7.0\template.pdb
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\staticwebassets\msbuild.template.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\staticwebassets\msbuild.build.template.props
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.template.props
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.template.props
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\staticwebassets.build.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\staticwebassets.development.json
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\scopedcss\bundle\template.styles.css
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\scopedcss\projectbundle\template.bundle.scp.css
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.dll
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\refint\template.dll
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.pdb
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\template.genruntimeconfig.cache
+C:\Repositorio\taller 2\template2parcial\TemplateTaller2Parcial22023\obj\Debug\net7.0\ref\template.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\appsettings.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\template.staticwebassets.runtime.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\template.exe
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\template.deps.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\template.runtimeconfig.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\template.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\template.pdb
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.csproj.AssemblyReference.cache
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.AssemblyInfoInputs.cache
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.AssemblyInfo.cs
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.csproj.CoreCompileInputs.cache
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.RazorAssemblyInfo.cache
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.RazorAssemblyInfo.cs
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\staticwebassets\msbuild.template.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\staticwebassets\msbuild.build.template.props
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.template.props
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.template.props
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\scopedcss\bundle\template.styles.css
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\scopedcss\projectbundle\template.bundle.scp.css
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\refint\template.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.pdb
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.genruntimeconfig.cache
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\ref\template.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\EntityFramework.SqlServer.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\EntityFramework.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Data.SQLite.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Data.SqlClient.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Data.SQLite.EF6.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win-arm64\native\sni.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win-x64\native\sni.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win-x86\native\sni.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\franc\OneDrive\Escritorio\Facultad-2do-cuatrimestre\Taller2\tl2-2doParcial-2023-FranceFalci\obj\Debug\net7.0\template.csproj.CopyComplete

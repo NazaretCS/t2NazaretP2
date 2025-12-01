@@ -1,0 +1,69 @@
+@using Reservas.Modelos;
+@model CrearReservaViewModel
+
+@if (Model.TieneMensajeDeError)
+{
+  <p>@Model.MensajeDeError</p>
+}
+<form asp-controller="Reserva" asp-action="CrearReserva">
+  <div class="form-group">
+    <label asp-for="@Model.Nombre"></label>
+    <input asp-for="@Model.Nombre" class="form-control" />
+    <span asp-validation-for="@Model.Nombre" class="text-danger"></span>
+
+  </div>
+
+  <div class="form-group">
+    <label asp-for="@Model.NumComensales"></label>
+    <input asp-for="@Model.NumComensales" class="form-control" />
+    <span asp-validation-for="@Model.NumComensales" class="text-danger"></span>
+
+  </div>
+  <div class="form-group">
+    <label asp-for="@Model.Codigo"></label>
+    <input asp-for="@Model.Codigo" class="form-control" />
+    <span asp-validation-for="@Model.Codigo" class="text-danger"></span>
+
+  </div>
+  @* <div class="form-group">
+    <label asp-for="@Model.IdMesa"></label>
+    <input asp-for="@Model.IdMesa" class="form-control" />
+    <span asp-validation-for="@Model.IdMesa" class="text-danger"></span>
+
+  </div> *@
+  <div class="form-group">
+    <label asp-for="@Model.evento"></label>
+    <select asp-for="@Model.evento" class="form-control">
+      @foreach (var evento in Enum.GetValues(typeof(Evento)))
+      {
+        <option value="@evento">@evento</option>
+      }
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label asp-for="@Model.IdMesa"></label>
+    <select asp-for="@Model.IdMesa" class="form-control">
+      @foreach (var mesa in @Model.mesas)
+      {
+        <option value="@mesa.IdMesa">@mesa.Nombre</option>
+      }
+    </select>
+  </div>
+  @* <div class="form-group">
+    <label asp-for="@Model.NombreMesa"></label>
+    <select asp-for="@Model.NombreMesa" class="form-control">
+      @foreach (var evento in Enum.GetValues(typeof(Evento)))
+      {
+        <option value="@evento">@evento</option>
+      }
+    </select>
+  </div> *@
+
+
+
+  <button type="submit" class="btn btn-primary">Enviar</button>
+</form>
+@section Scripts {
+  <partial name="_ValidationScriptsPartial" />
+}

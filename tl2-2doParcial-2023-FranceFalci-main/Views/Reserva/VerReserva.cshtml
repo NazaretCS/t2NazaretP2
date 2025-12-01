@@ -1,0 +1,41 @@
+@model ReservaViewModel
+
+<h2>Usuarios</h2>
+
+
+
+<table class="table table-dark">
+  <thead>
+    <tr>
+      @* <th hidden>ID</th> *@
+      <th>Id Reserva</th>
+      <th>Id Mesa</th>
+      <th>Codigo Reserva</th>
+      <th>N comensales</th>
+      <th>evento</th>
+      <th>NombreMesa</th>
+      <th>Cliente</th>
+
+
+
+    </tr>
+  </thead>
+  <tbody>
+ 
+      <tr>
+        <td>@Model.IdReserva</td>
+        <td>@Model.IdMesa</td>
+        <td>@Model.Codigo</td>
+        <td>@Model.NumComensales</td>
+        <td>@Model.evento</td>
+        <td>@Model.NombreMesa</td>
+
+        <td>@Model.Nombre</td>
+      </tr>
+
+
+
+
+    
+  </tbody>
+</table>
